@@ -67,9 +67,9 @@ gold <- epsAu(wvl)
 # helping functions are also provided for common clusters, 
 # e.g. dimer, chain, array, helix
 positions <- rbind(c(0, 0, 0), # first particle
-                   c(0, 0, 0.2)) # second particle
+                   c(0, 0, 0.2)) # second particle at z=200nm
 
-a <- 20e-3; b <- 10e-3 # sizes in microns
+a <- 20e-3; b <- 10e-3 # sizes are in microns
 
 sizes <- rbind(c(a, b, b),
                c(a, b, b))
