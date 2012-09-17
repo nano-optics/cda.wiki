@@ -63,31 +63,33 @@ library(cda)
 wvl <- seq(400,900)
 gold <- epsAu(wvl)
 
-# define a cluster of particles
-positions <- rbind(c(0, 0, 0),
-                   c(0, 0, 0.2))
+# define a cluster of particles by hand 
+# helping functions are also provided for common clusters, 
+# e.g. dimer, chain, array, helix
+positions <- rbind(c(0, 0, 0), # first particle
+                   c(0, 0, 0.2)) # second particle
 
-a <- 20e-3; b <- 10e-3
+a <- 20e-3; b <- 10e-3 # sizes in microns
 
 sizes <- rbind(c(a, b, b),
                c(a, b, b))
 
-angles <- rbind(c(0, 0, 0),
-                c(pi/4, pi/3, pi/4))
+angles <- rbind(c(0, 0, 0), # Euler angles for first particle
+                c(pi/4, pi/3, pi/4)) # second particle
 
+# store as a list
 cluster <- list(r = positions, sizes = sizes, angles = angles)
 
 # calculate extinction spectrum at fixed incidence
-
 linear <- linear_extinction_spectrum(cluster, gold)
+# plot
 ggplot(linear,aes(wavelength, value, color=variable)) + geom_path()
 
 # calculate orientation-averaged optical activity
 circular <- circular_dichroism_spectrum(cluster, gold)
-
+# plot
 ggplot(circular, aes(wavelength, value, color=variable)) + 
   facet_grid(type~variable, scales="free") + geom_path()
-
 ```
 
 ## Demos of use
