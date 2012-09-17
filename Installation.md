@@ -53,3 +53,14 @@ system(paste("open", system.file("publis","circular_dichroism.pdf",package="cda"
 ## which can be copied from the publis/ directory
 list.files(system.file("publis", package="cda"), recursive=TRUE)
 ```
+
+## Demos of use
+
+### Optical activity
+[dimer of nanorods](dimer_cd)
+[helix of nanorods](helix_cd)
+
+### Extinction spectra
+[dimer of nanorods](dimer_linear)
+
+### Diffractive coupling
