@@ -27,11 +27,16 @@ install.packages(dependencies)
 install.packages("cda")
 ```
 
+## Loading the package
+
 ```
 ## load the package
 library(cda)
 ?"cda-package"
 ```
+
+## First steps
+
 
 ```
 ## Two introductory documents
@@ -45,7 +50,3 @@ system(paste("open", system.file("publis","circular_dichroism.pdf",package="cda"
 ## which can be copied from the publis/ directory
 list.files(system.file("publis", package="cda"), recursive=TRUE)
 ```
-
-## Loading the package
-
-## First steps
