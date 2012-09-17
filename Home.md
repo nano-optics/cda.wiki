@@ -2,6 +2,6 @@ The cda package implements the coupled-dipole approximation for electromagnetic 
 
 This wiki provides information to start using the package.
 
-[Installation to get started]
+[Installation](to get started)
 
-[CircularDichroism to perform calculations of optical activity]
+[CircularDichroism](to perform calculations of optical activity)
