@@ -47,11 +47,6 @@ vignette(package = "cda")
 
 ## A few examples
 demo(package = "cda")
-
-## A number of figures reproduced from recent works in the literature
-system(paste("open", system.file("publis","circular_dichroism.pdf",package="cda")))
-## which can be copied from the publis/ directory
-list.files(system.file("publis", package="cda"), recursive=TRUE)
 ```
 
 ## Basic example
@@ -60,11 +55,17 @@ list.files(system.file("publis", package="cda"), recursive=TRUE)
 
 ## Demos included in the package
 
-### Optical activity
-[dimer of nanorods](dimer_cd)
-[helix of nanorods](helix_cd)
 
-### Extinction spectra
-[dimer of nanorods](dimer_linear)
+clusters_3d               generate 3D views of some predefined cluster shapes
+                          using RGL rendering or povray
+diffractive_chain         extinction spectrum of a square array of gold
+                          nanorods
+dimer_cd                  circular dichroism for a chiral dimer of gold
+                          nanorods
+dimer_linear              extinction spectrum of a dimer of gold nanorods
+helix_cd                  circular dichroism for a helix of gold
+                          nanoparticles
+lattice_sum               lattice sum for a 2D square array of dipoles
+timing_dispersion         testing the direct inversion of the interaction
+                          matrix vs solving the linear system
 
-### Diffractive coupling
