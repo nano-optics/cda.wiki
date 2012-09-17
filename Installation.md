@@ -8,8 +8,8 @@ required <- c("Rcpp", # R/C++ interface
               "RcppArmadillo", # Rcpp interface with the Armadillo linear algebra C++ library
               "statmod", # provides Gauss-Legendre quadrature points for orientation-averaging
               "randtoolbox", # helping functions for Quasi-Monte Carlo integration
-              "reshape2", # 
-              "plyr"
+              "reshape2", # data reshaping
+              "plyr" # convenience split-and-apply functions
               )
 suggested <- c("dielectric", # permittivity of common materials
                "rgl", # R interface to OpenGL for 3D visualisation
