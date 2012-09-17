@@ -54,6 +54,42 @@ system(paste("open", system.file("publis","circular_dichroism.pdf",package="cda"
 list.files(system.file("publis", package="cda"), recursive=TRUE)
 ```
 
+## Basic example
+
+```
+library(cda)
+
+# dielectric function
+wvl <- seq(400,900)
+gold <- epsAu(wvl)
+
+# define a cluster of particles
+positions <- rbind(c(0, 0, 0),
+                   c(0, 0, 0.2))
+
+a <- 20e-3; b <- 10e-3
+
+sizes <- rbind(c(a, b, b),
+               c(a, b, b))
+
+angles <- rbind(c(0, 0, 0),
+                c(pi/4, pi/3, pi/4))
+
+cluster <- list(r = positions, sizes = sizes, angles = angles)
+
+# calculate extinction spectrum at fixed incidence
+
+linear <- linear_extinction_spectrum(cluster, gold)
+ggplot(linear,aes(wavelength, value, color=variable)) + geom_path()
+
+# calculate orientation-averaged optical activity
+circular <- circular_dichroism_spectrum(cluster, gold)
+
+ggplot(circular, aes(wavelength, value, color=variable)) + 
+  facet_grid(type~variable, scales="free") + geom_path()
+
+```
+
 ## Demos of use
 
 ### Optical activity
