@@ -4,4 +4,4 @@ This wiki provides information to start using the package.
 
 [to get started](wiki/Installation)
 
-[to perform calculations of optical activity](wiki/CircularDichroism)
+[various utility functions](wiki/functions)
