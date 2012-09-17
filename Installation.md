@@ -55,7 +55,7 @@ demo(package = "cda")
 
 ## Demos included in the package
 
-
+```
 clusters_3d               generate 3D views of some predefined cluster shapes
                           using RGL rendering or povray
 diffractive_chain         extinction spectrum of a square array of gold
@@ -69,3 +69,4 @@ lattice_sum               lattice sum for a 2D square array of dipoles
 timing_dispersion         testing the direct inversion of the interaction
                           matrix vs solving the linear system
 
+```
