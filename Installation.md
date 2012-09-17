@@ -1,6 +1,12 @@
 ## Installing R
 
+R is open-source, and available for all major platforms. See this [documentation for detailed instructions](http://cran.r-project.org/doc/manuals/R-admin.html), or simply [download and install it](http://www.r-project.org/index.html).
+
+_Optionally_, I suggest to install a good editor, such as [Rstudio](http://rstudio.org/).
+
 ## Installing the cda package and its dependencies
+
+The easiest way to install packages is from within R itself; it will download the files from the [central repository](http://cran.r-project.org/index.html) and install the packages in a local library.
 
 ### Quick way
 
@@ -30,14 +36,11 @@ install.packages("cda")
 ## Loading the package
 
 ```
-## load the package
 library(cda)
-?"cda-package"
+?"cda-package" # access to help
 ```
 
 ## First steps
-
-
 ```
 ## Two introductory documents
 vignette(package = "cda")
