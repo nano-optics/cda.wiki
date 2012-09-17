@@ -1,5 +1,6 @@
 ```
 library(cda)
+library(ggplot2)
 
 # dielectric function
 wvl <- seq(400,900)
