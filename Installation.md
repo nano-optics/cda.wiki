@@ -2,14 +2,21 @@
 
 ## Installing the cda package and its dependencies
 
-## Required dependencies
+## Required and suggested dependencies
 ```
-dependencies <- c("ggplot2", # plotting and data reshaping
-                  "Rcpp", # R/C++ interface
-                  "RcppArmadillo", # Rcpp interface with the Armadillo <1> linear algebra  C++ library
-                  "statmod", # provides Gauss-Legendre quadrature points for orientation-averaging
-                  "rgl" # R interface to OpenGL for 3D visualisation
-                  )
+required <- c("Rcpp", # R/C++ interface
+              "RcppArmadillo", # Rcpp interface with the Armadillo linear algebra C++ library
+              "statmod", # provides Gauss-Legendre quadrature points for orientation-averaging
+              "randtoolbox", # helping functions for Quasi-Monte Carlo integration
+              "reshape2", # 
+              "plyr"
+              )
+suggested <- c("dielectric", # permittivity of common materials
+               "rgl", # R interface to OpenGL for 3D visualisation
+               "ggplot2", # plotting and data reshaping
+               "gridExtra" # misc. plotting facilities
+               )
+dependencies <- c(required, suggested)
 install.packages(dependencies)
 install.packages("cda")
 
