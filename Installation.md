@@ -2,7 +2,13 @@
 
 ## Installing the cda package and its dependencies
 
-## Required and suggested dependencies
+### Quick way
+
+```
+install.packages("cda", dependencies = TRUE)
+```
+
+### Pre-installing required and suggested dependencies manually
 ```
 required <- c("Rcpp", # R/C++ interface
               "RcppArmadillo", # Rcpp interface with the Armadillo linear algebra C++ library
@@ -19,10 +25,15 @@ suggested <- c("dielectric", # permittivity of common materials
 dependencies <- c(required, suggested)
 install.packages(dependencies)
 install.packages("cda")
+```
 
+```
 ## load the package
 library(cda)
+?"cda-package"
+```
 
+```
 ## Two introductory documents
 vignette(package = "cda")
 
