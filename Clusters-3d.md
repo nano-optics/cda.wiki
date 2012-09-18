@@ -1,1 +1,1 @@
-![pic](wiki/chain-rgl)![pic](wiki/dimer-rgl)![pic](wiki/helix-rgl)
+![pic](https://github.com/baptiste/cda/wiki/chain-rgl)![pic](https://github.com/baptiste/cda/wiki/dimer-rgl)![pic](https://github.com/baptiste/cda/wiki/helix-rgl)
