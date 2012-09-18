@@ -55,11 +55,15 @@ demo(package = "cda")
 
 ## Demos included in the package
 
+
+[](clusters_3d)
+               generate 3D views of some predefined cluster shapes
+               using RGL rendering or povray
+
+[](diffractive_chain)         
+               extinction spectrum of a square array of gold nanorods
+
 ```
-clusters_3d               generate 3D views of some predefined cluster shapes
-                          using RGL rendering or povray
-diffractive_chain         extinction spectrum of a square array of gold
-                          nanorods
 dimer_cd                  circular dichroism for a chiral dimer of gold
                           nanorods
 dimer_linear              extinction spectrum of a dimer of gold nanorods
