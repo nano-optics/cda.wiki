@@ -56,11 +56,11 @@ demo(package = "cda")
 ## Demos included in the package
 
 
-[](clusters_3d)
+[clusters_3d](clusters_3d)
                generate 3D views of some predefined cluster shapes
                using RGL rendering or povray
 
-[](diffractive_chain)         
+[diffractive_chain](diffractive_chain)         
                extinction spectrum of a square array of gold nanorods
 
 ```
