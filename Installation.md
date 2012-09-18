@@ -2,7 +2,7 @@
 
 R is open-source, and available for all major platforms. See this [documentation for detailed instructions](http://cran.r-project.org/doc/manuals/R-admin.html), or simply [download and install it](http://www.r-project.org/index.html).
 
-_Optionally_, I would suggest you install a good script editor, such as [Rstudio](http://rstudio.org/), or emacs (with ESS mode).
+_Optionally_, I would suggest you also install a good script editor, such as [Rstudio](http://rstudio.org/), or emacs (with ESS mode).
 
 ## Installing the cda package and its dependencies
 
@@ -14,7 +14,7 @@ The easiest way to install packages is from within R itself; it will download th
 install.packages("cda", dependencies = TRUE)
 ```
 
-### Pre-installing required and suggested dependencies manually
+### Alternative: step-by-step way: pre-installing required and suggested dependencies manually
 ```
 required <- c("Rcpp", # R/C++ interface
               "RcppArmadillo", # Rcpp interface with the Armadillo linear algebra C++ library
