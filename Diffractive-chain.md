@@ -1,1 +1,1 @@
-![pic](https://github.com/baptiste/cda/wiki/chain)
+![pic](https://github.com/baptiste/cda/wiki/chain.png)
