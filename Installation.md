@@ -58,10 +58,13 @@ demo(package = "cda")
 [clusters_3d](clusters_3d) generate 3D views of some predefined cluster shapes using RGL rendering or povray
 
 [dimer_linear](dimer_linear) extinction spectrum of a dimer of gold nanorods
+
 [dimer_cd](dimer_cd) circular dichroism for a chiral dimer of gold nanorods
+
 [helix_cd](helix_cd) circular dichroism for a helix of gold nanoparticles
 
 [diffractive_chain](diffractive_chain) extinction spectrum of a square array of gold nanorods
+
 [lattice_sum](lattice_sum) lattice sum for a 2D square array of dipoles
 
 [timing_dispersion](timing_dispersion) testing the direct inversion of the interaction matrix vs solving the linear system
