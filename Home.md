@@ -6,7 +6,7 @@ This wiki provides information to start using the package.
 
 ## Basic example
 
-[Simulating extinction and optical activity from a dimer of gold nanorods](basic)
+[Simulating extinction and optical activity from a dimer of gold nanorods](wiki/basic)
 
 ## Demos and tutorials
 
