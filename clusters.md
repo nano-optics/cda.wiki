@@ -17,7 +17,7 @@ library(rgl)
 
 cl1 <- list(r = rbind(c(0, 0, 0),
                       c(0, 500, 0)),
-            angles = rbind(c(0, pi/2, 0),
+            angles = rbind(c(0, 0, 0),
                            c(0, pi/2, pi/3)),
             sizes = rbind(c(50, 20, 20),
                           c(40, 30, 30)))

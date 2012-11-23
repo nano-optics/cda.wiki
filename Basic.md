@@ -1,42 +1,61 @@
-```
+In this example we define a dimer of nanorods,  model its optical response to linearly polarised light at fixed incidence, and orientation-averaged optical activity.
+
+
+```r
 library(cda)
+library(rgl)
 library(ggplot2)
+```
+
+
+
+
+
+### Manually defining a cluster
+
+```r
 
 # dielectric function
 wvl <- seq(400,900)
 gold <- epsAu(wvl)
 
 # define a cluster of particles
-positions <- rbind(c(0, 0, 0),
-                   c(0, 0, 0.2))
+cl <- list(r = rbind(c(0, 0, 0),
+                      c(0, 0, 200)),
+            angles = rbind(c(0, 0, 0),
+                           c(pi/4, 0, 0)),
+            sizes = rbind(c(40, 20, 20),
+                          c(40, 20, 20)))
 
-a <- 40e-3; b <- 15e-3
-
-sizes <- rbind(c(a, b, b),
-               c(a, b, b))
-
-angles <- rbind(c(0, 0, 0),
-                c(pi/20, pi/2, 0))
-
-cluster <- list(r = positions, sizes = sizes, angles = angles)
-
+# visualise
+rgl.ellipsoids(cl$r, cl$sizes, cl$angles, col="gold")
+rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
 ```
 
-```
+![plot of chunk cluster](basic-cluster.png) 
+
+# calculate extinction, absorption, scattering of linearly polarised light at fixed incidence
+
+
+```r
 # calculate extinction spectrum at fixed incidence
 
-linear <- linear_extinction_spectrum(cluster, gold)
+linear <- linear_extinction_spectrum(cl, gold)
 ggplot(linear, aes(wavelength, value, color=variable)) + geom_path()
+```
 
-```
-![linear](https://raw.github.com/wiki/baptiste/cda/linear.png)
-```
+![plot of chunk linear](basic-linear.png) 
+
+
 # calculate orientation-averaged optical activity
-circular <- circular_dichroism_spectrum(cluster, gold)
+
+
+```r
+circular <- circular_dichroism_spectrum(cl, gold)
 
 ggplot(circular, aes(wavelength, value, color=variable)) + 
   facet_grid(type~variable, scales="free") + geom_path()
-
 ```
 
-![circular](https://raw.github.com/wiki/baptiste/cda/circular.png)
+![plot of chunk oa](basic-oa.png) 
+
