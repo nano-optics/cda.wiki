@@ -55,7 +55,7 @@ demo(package = "cda")
 
 ## Demos included in the package
 
-[clusters_3d](clusters_3d) generate 3D views of some predefined cluster shapes using RGL rendering or povray
+[clusters](clusters) generate 3D views of some predefined cluster shapes using RGL rendering or povray
 
 [dimer_linear](dimer_linear) extinction spectrum of a dimer of gold nanorods
 
@@ -67,4 +67,4 @@ demo(package = "cda")
 
 [lattice_sum](lattice_sum) lattice sum for a 2D square array of dipoles
 
-[timing_dispersion](timing_dispersion) testing the direct inversion of the interaction matrix vs solving the linear system
+[multiple_incidence](multiple_incidence) dispersion plot with varying angles of incidence
