@@ -53,7 +53,7 @@ demo(package = "cda")
 
 [Simulating extinction and optical activity from a dimer of gold nanorods](basic)
 
-## Demos included in the package
+## Demos and tutorials
 
 [clusters](clusters) generate 3D views of some predefined cluster shapes using RGL rendering or povray
 
