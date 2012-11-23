@@ -68,3 +68,15 @@ demo(package = "cda")
 [lattice_sum](lattice_sum) lattice sum for a 2D square array of dipoles
 
 [multiple_incidence](multiple_incidence) dispersion plot with varying angles of incidence
+
+
+## Technical aspects and tests
+
+[timing_inversion](timing_inversion) is it faster to invert the interaction matrix once, or solve a linear system for multiple angles of incidence?
+
+[averaging_method](averaging_method) compares the performance of GL quadrature, QMC, and basic grid
+
+[trivial_tests](trivial_tests) checks the correctness of the results in trivial situations (non-chiral cluster, translations, rotations, inversion).
+
+
+
