@@ -2,9 +2,7 @@ The cda package implements the coupled-dipole approximation for electromagnetic 
 
 This wiki provides information to start using the package.
 
-[to get started](wiki/Installation)
-
-[various utility functions](wiki/functions)
+[Installation + getting started](wiki/Installation)
 
 ## Basic example
 
