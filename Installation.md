@@ -57,25 +57,25 @@ demo(package = "cda")
 
 [clusters](clusters) generate 3D views of some predefined cluster shapes using RGL rendering or povray
 
-[dimer_linear](wiki/dimer_linear) extinction spectrum of a dimer of gold nanorods
+[dimer_linear](dimer_linear) extinction spectrum of a dimer of gold nanorods
 
-[dimer_cd](wiki/dimer_cd) circular dichroism for a chiral dimer of gold nanorods
+[dimer_cd](dimer_cd) circular dichroism for a chiral dimer of gold nanorods
 
-[helix_cd](wiki/helix_cd) circular dichroism for a helix of gold nanoparticles
+[helix_cd](helix_cd) circular dichroism for a helix of gold nanoparticles
 
-[diffractive_chain](wiki/diffractive_chain) extinction spectrum of a square array of gold nanorods
+[diffractive_chain](diffractive_chain) extinction spectrum of a square array of gold nanorods
 
-[lattice_sum](wiki/lattice_sum) lattice sum for a 2D square array of dipoles
+[lattice_sum](lattice_sum) lattice sum for a 2D square array of dipoles
 
-[multiple_incidence](wiki/multiple_incidence) dispersion plot with varying angles of incidence
+[multiple_incidence/multiple_incidence) dispersion plot with varying angles of incidence
 
 ## Technical aspects and tests
 
-[timing_inversion](wiki/timing_inversion) is it faster to invert the interaction matrix once, or solve a linear system for multiple angles of incidence?
+[timing_inversion](timing_inversion) is it faster to invert the interaction matrix once, or solve a linear system for multiple angles of incidence?
 
-[averaging_method](wiki/averaging_method) compares the performance of GL quadrature, QMC, and basic grid
+[averaging_method](averaging_method) compares the performance of GL quadrature, QMC, and basic grid
 
-[trivial_tests](wiki/trivial_tests) checks the correctness of the results in trivial situations (non-chiral cluster, translations, rotations, inversion).
+[trivial_tests](trivial_tests) checks the correctness of the results in trivial situations (non-chiral cluster, translations, rotations, inversion).
 
 
 
