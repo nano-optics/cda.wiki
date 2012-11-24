@@ -30,5 +30,4 @@ This wiki provides information to start using the package.
 
 [averaging_method](wiki/averaging_method) compares the performance of GL quadrature, QMC, and basic grid
 
-[trivial_tests](wiki/trivial_tests) checks the correctness of the results in trivial situations (non-chiral cluster, translations, rotations, inversion).
 
