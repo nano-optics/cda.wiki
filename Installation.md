@@ -51,7 +51,7 @@ demo(package = "cda")
 
 ## Basic example
 
-[Simulating extinction and optical activity from a dimer of gold nanorods](wiki/basic)
+[Simulating extinction and optical activity from a dimer of gold nanorods](wiki/Basic)
 
 ## Demos and tutorials
 
