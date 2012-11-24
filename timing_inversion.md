@@ -1,4 +1,4 @@
-The linear system of coupled-dipole equations may have to be solved a large number of times when angular averaging is required. Depending on the size of the system, and presumably the machine where the code is run, in some circumstances it could potentially prove faster to directly invert the interaction matrix once, rather than solving the linear system for each configuration. Here we compare both options, and find that inversion is always slower.
+The linear system of coupled-dipole equations may have to be solved a large number of times when angular averaging is required. Depending on the size of the system, and presumably the machine where the code is run, in some circumstances it could potentially prove faster to directly invert the interaction matrix once, rather than solving the linear system for each configuration. Here we compare both options, and find that inversion is generally slower.
 
 
 ```r
@@ -34,11 +34,11 @@ comparison1 <- microbenchmark(direct = dispersion_spectrum(cl1, Angles1, Axes1, 
 ```
 
 <!-- html table generated in R 2.15.2 by xtable 1.7-0 package -->
-<!-- Sun Nov 25 10:34:36 2012 -->
+<!-- Sun Nov 25 10:38:30 2012 -->
 <TABLE >
 <TR> <TH>  </TH> <TH> expr </TH> <TH> mean </TH> <TH> median </TH> <TH> min </TH> <TH> max </TH>  </TR>
-  <TR> <TD align="right"> 1 </TD> <TD> direct </TD> <TD align="right"> 10.34 </TD> <TD align="right"> 9.88 </TD> <TD align="right"> 9.37 </TD> <TD align="right"> 13.25 </TD> </TR>
-  <TR> <TD align="right"> 2 </TD> <TD> inversion </TD> <TD align="right"> 10.43 </TD> <TD align="right"> 9.96 </TD> <TD align="right"> 9.46 </TD> <TD align="right"> 13.87 </TD> </TR>
+  <TR> <TD align="right"> 1 </TD> <TD> direct </TD> <TD align="right"> 10.83 </TD> <TD align="right"> 10.17 </TD> <TD align="right"> 9.47 </TD> <TD align="right"> 16.95 </TD> </TR>
+  <TR> <TD align="right"> 2 </TD> <TD> inversion </TD> <TD align="right"> 10.81 </TD> <TD align="right"> 10.10 </TD> <TD align="right"> 9.48 </TD> <TD align="right"> 17.49 </TD> </TR>
    </TABLE>
 
 ### large number of angles, small system
@@ -49,11 +49,11 @@ comparison2 <- microbenchmark(direct = dispersion_spectrum(cl1, Angles2, Axes2, 
 ```
 
 <!-- html table generated in R 2.15.2 by xtable 1.7-0 package -->
-<!-- Sun Nov 25 10:34:45 2012 -->
+<!-- Sun Nov 25 10:38:40 2012 -->
 <TABLE >
 <TR> <TH>  </TH> <TH> expr </TH> <TH> mean </TH> <TH> median </TH> <TH> min </TH> <TH> max </TH>  </TR>
-  <TR> <TD align="right"> 1 </TD> <TD> direct </TD> <TD align="right"> 45.88 </TD> <TD align="right"> 57.06 </TD> <TD align="right"> 27.64 </TD> <TD align="right"> 64.56 </TD> </TR>
-  <TR> <TD align="right"> 2 </TD> <TD> inversion </TD> <TD align="right"> 42.47 </TD> <TD align="right"> 52.93 </TD> <TD align="right"> 23.28 </TD> <TD align="right"> 58.05 </TD> </TR>
+  <TR> <TD align="right"> 1 </TD> <TD> direct </TD> <TD align="right"> 50.71 </TD> <TD align="right"> 57.51 </TD> <TD align="right"> 27.72 </TD> <TD align="right"> 87.98 </TD> </TR>
+  <TR> <TD align="right"> 2 </TD> <TD> inversion </TD> <TD align="right"> 45.12 </TD> <TD align="right"> 52.83 </TD> <TD align="right"> 23.54 </TD> <TD align="right"> 78.72 </TD> </TR>
    </TABLE>
 
 ### small number of angles, large system
@@ -64,11 +64,11 @@ comparison3 <- microbenchmark(direct = dispersion_spectrum(cl2, Angles1, Axes1, 
 ```
 
 <!-- html table generated in R 2.15.2 by xtable 1.7-0 package -->
-<!-- Sun Nov 25 10:34:55 2012 -->
+<!-- Sun Nov 25 10:38:50 2012 -->
 <TABLE >
 <TR> <TH>  </TH> <TH> expr </TH> <TH> mean </TH> <TH> median </TH> <TH> min </TH> <TH> max </TH>  </TR>
-  <TR> <TD align="right"> 1 </TD> <TD> direct </TD> <TD align="right"> 35.12 </TD> <TD align="right"> 35.39 </TD> <TD align="right"> 32.70 </TD> <TD align="right"> 39.46 </TD> </TR>
-  <TR> <TD align="right"> 2 </TD> <TD> inversion </TD> <TD align="right"> 58.60 </TD> <TD align="right"> 58.40 </TD> <TD align="right"> 55.48 </TD> <TD align="right"> 86.44 </TD> </TR>
+  <TR> <TD align="right"> 1 </TD> <TD> direct </TD> <TD align="right"> 37.91 </TD> <TD align="right"> 36.92 </TD> <TD align="right"> 33.42 </TD> <TD align="right"> 53.90 </TD> </TR>
+  <TR> <TD align="right"> 2 </TD> <TD> inversion </TD> <TD align="right"> 64.81 </TD> <TD align="right"> 61.99 </TD> <TD align="right"> 56.22 </TD> <TD align="right"> 102.70 </TD> </TR>
    </TABLE>
 
 
