@@ -22,13 +22,11 @@ gold <- epsAu(wvl)
 cl1 <- cluster_helix(N=20, R0=500, pitch=1000, 
                           delta=pi/7, delta0=0, right=TRUE,
                           a=100, b=50, c=50,
-                          angles='helix',
-                          seed=123)
+                          angles='helix')
 cl2 <- cluster_helix(N=20, R0=500, pitch=1000, 
                           delta=pi/7, delta0=0, right=TRUE,
                           a=50, b=50, c=50,
-                          angles="helix",
-                          seed=123)
+                          angles="helix")
 hel <- helix(N = 20, R0 = 500, pitch = 1000, delta = pi/7, 
              delta0 = 0, right = TRUE)
 # visualise
