@@ -51,11 +51,11 @@ demo(package = "cda")
 
 ## Basic example
 
-[Simulating extinction and optical activity from a dimer of gold nanorods](wiki/Basic)
+[Simulating extinction and optical activity from a dimer of gold nanorods](basic)
 
 ## Demos and tutorials
 
-[clusters](wiki/clusters) generate 3D views of some predefined cluster shapes using RGL rendering or povray
+[clusters](clusters) generate 3D views of some predefined cluster shapes using RGL rendering or povray
 
 [dimer_linear](wiki/dimer_linear) extinction spectrum of a dimer of gold nanorods
 
