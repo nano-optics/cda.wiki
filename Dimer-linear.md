@@ -1,1 +1,0 @@
-![pic](https://github.com/baptiste/cda/wiki/dimer-linear.png)
