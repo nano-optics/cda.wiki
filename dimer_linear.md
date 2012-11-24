@@ -1,3 +1,4 @@
+The localised plasmon resonance of a dimer of nanoparticles in close proximity may be described in the framework of hybridisation theory. As the separation decreases, electromagnetic coupling between the particles influences the net local field experienced by each particle, resulting in a shift of the resonance. 
 
 
 ```r
@@ -17,7 +18,6 @@ library(ggplot2)
 wvl <- seq(400, 900)
 gold <- epsAu(wvl)
 ```
-
 
 
 ### Influence of the particle separation
