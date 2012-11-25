@@ -2,6 +2,8 @@ The cda package implements the coupled-dipole approximation for electromagnetic 
 
 This wiki provides information to start using the package.
 
+$x \lt y$
+
 [Installation + getting started](wiki/Installation)
 
 ## Basic example
@@ -29,5 +31,4 @@ This wiki provides information to start using the package.
 [timing_inversion](wiki/timing_inversion) is it faster to invert the interaction matrix once, or solve a linear system for multiple angles of incidence?
 
 [averaging_method](wiki/averaging_method) compares the performance of GL quadrature, QMC, and basic grid
-
 
