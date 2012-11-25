@@ -2,9 +2,6 @@ The cda package implements the coupled-dipole approximation for electromagnetic 
 
 This wiki provides information to start using the package.
 
-\(\frac {1} {2}\)
-$$\frac {1} {2}$$
-
 [Installation + getting started](wiki/Installation)
 
 ## Basic example
