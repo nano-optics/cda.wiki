@@ -50,8 +50,7 @@ simulation <- function(N=3, ar=1, ...){
   cl <- cluster_helix(N, R0=12, pitch=15, 
                           delta=pi/2, delta0=0, right=TRUE,
                           a=5, b=5/ar, c=5/ar,
-                          angles="helix",
-                          seed=123)
+                          angles="helix")
   circular_dichroism_spectrum(cl, material = gold, medium=1.33)
   
 }
@@ -64,7 +63,7 @@ p <-
   geom_line(aes(wavelength, value, 
                 colour=factor(N))) +
   labs(y=expression(sigma[ext]*" /"*nm^2),
-       x=expression(wavelength*" /"*nm), colour="dihedral angle") 
+       x=expression(wavelength*" /"*nm), colour="# particles") 
 
 p
 ```
