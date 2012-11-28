@@ -67,7 +67,7 @@ demo(package = "cda")
 
 [lattice_sum](lattice_sum) lattice sum for a 2D square array of dipoles
 
-[multiple_incidence/multiple_incidence) dispersion plot with varying angles of incidence
+[multiple_incidence](multiple_incidence) dispersion plot with varying angles of incidence
 
 ## Technical aspects and tests
 
