@@ -42,11 +42,13 @@ library(cda)
 
 ## First steps
 ```
-## Two introductory documents
-vignette(package = "cda")
+## Introductory document
+vignette("CD-theory", package = "cda")
 
 ## A few examples
 demo(package = "cda")
+# then run 
+# demo(dimer_cd) # etc.
 ```
 
 ## Basic example
