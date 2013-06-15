@@ -2,7 +2,7 @@
 
 R is open-source, and available for all major platforms. See this [documentation for detailed instructions](http://cran.r-project.org/doc/manuals/R-admin.html), or simply [download and install it](http://www.r-project.org/index.html).
 
-_Optionally_, I would suggest you also install a good script editor, such as [Rstudio](http://rstudio.org/), or emacs (with ESS mode).
+_Optionally_, but highly recommended, you should also install a good script editor, such as [Rstudio](http://rstudio.org/), or emacs (with ESS mode).
 
 ## Installing the cda package and its dependencies
 
