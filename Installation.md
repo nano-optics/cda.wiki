@@ -33,6 +33,18 @@ install.packages(dependencies)
 install.packages("cda")
 ```
 
+### Development version
+
+The code under development is available on github; the most recent package can be installed from R,
+
+```
+library(devtools)
+install_github("cda", "baptiste")
+```
+
+On Windows, some tools will be required to compile the C++ code; for convenience here is a link to the [currrent Windows binary](wiki/cda_1.3.3.zip).
+
+
 ## Loading the package
 
 ```
