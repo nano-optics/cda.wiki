@@ -5,6 +5,8 @@ A helix of more than 4 spheres is chiral, and displays optical activity. In cont
 library(cda)
 library(rgl)
 library(ggplot2)
+library(reshape2)
+library(plyr)
 ```
 
 
@@ -60,7 +62,7 @@ comparison <- mdply(params, simulation)
 p <- 
   ggplot(data=subset(comparison, type == "CD" & variable == "extinction")) + 
   facet_grid(ar ~ ., scales="free") +
-  geom_line(aes(wavelength, value, 
+  geom_line(aes(wavelength, value/N, 
                 colour=factor(N))) +
   labs(y=expression(sigma[ext]*" /"*nm^2),
        x=expression(wavelength*" /"*nm), colour="# particles") 

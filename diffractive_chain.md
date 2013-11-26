@@ -1,10 +1,12 @@
-In this example we consider a periodic arrangement of ellipsoid along a line, with a separation of the order of the wavelength. The incident light is perpendicular to the chain axis. As the number of particle grows, the signature of diffractive coupling rises from the shadows of the single-particle spectrum.
+In this example we consider a periodic arrangement of ellipsoids along a line, with a separation of the order of the wavelength. The incident light is perpendicular to the chain axis. As the number of particle grows, the signature of diffractive coupling rises from the shadows of the single-particle spectrum.
 
 
 ```r
 library(cda)
 library(rgl)
 library(ggplot2)
+library(reshape2)
+library(plyr)
 ```
 
 
@@ -32,20 +34,20 @@ rgl.ellipsoids(cl$r, cl$sizes, cl$angles, col="gold")
 
 chain <- function(N, pitch = 500, ...){
   cl <- cluster_chain(N, pitch, ...)
-  linear_extinction_spectrum(cluster = cl, material = gold)
+  dispersion_spectrum(cluster = cl, material = gold)
 }
   
 params <- data.frame(N=c(1, 10, 50))
 comparison <- mdply(params, chain)
 
 p <- 
-  ggplot(data=comparison)+
-labs(y=expression(sigma[ext]*" /"*nm^2),
+  ggplot(data=comparison)+ facet_wrap(~type, ncol=1, scales="free")+
+labs(y=expression(sigma*" /"*nm^2),
        x=expression(wavelength*" /"*nm),
        colour = expression(N), linetype=expression(polarisation))+
-  geom_line(aes(wavelength, value, linetype=variable,
+  geom_line(aes(wavelength, value/N, linetype=polarisation,
                 colour=factor(N),
-                group=interaction(N,variable)))
+                group=interaction(N,polarisation)))
 
 p
 ```

@@ -5,6 +5,8 @@ In this example we define a dimer of nanorods,  model its optical response to li
 library(cda)
 library(rgl)
 library(ggplot2)
+library(reshape2)
+library(plyr)
 ```
 
 
@@ -20,11 +22,11 @@ gold <- epsAu(wvl)
 
 # define a cluster of particles
 cl <- list(r = rbind(c(0, 0, 0),
-                      c(0, 0, 200)),
+                      c(0, 0, -100)),
             angles = rbind(c(0, 0, 0),
                            c(pi/4, 0, 0)),
-            sizes = rbind(c(40, 20, 20),
-                          c(40, 20, 20)))
+            sizes = rbind(c(30, 10, 10),
+                          c(30, 10, 10)))
 
 # visualise
 rgl.ellipsoids(cl$r, cl$sizes, cl$angles, col="gold")
@@ -39,8 +41,9 @@ rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
 ```r
 # calculate extinction spectrum at fixed incidence
 
-linear <- linear_extinction_spectrum(cl, gold)
-ggplot(linear, aes(wavelength, value, color=variable)) + geom_path()
+linear <- dispersion_spectrum(cl, gold)
+ggplot(linear, aes(wavelength, value, linetype=type)) +
+  facet_wrap(~polarisation) + geom_path()
 ```
 
 ![plot of chunk linear](basic-linear.png) 
@@ -53,7 +56,7 @@ ggplot(linear, aes(wavelength, value, color=variable)) + geom_path()
 circular <- circular_dichroism_spectrum(cl, gold)
 
 ggplot(circular, aes(wavelength, value, color=variable)) + 
-  facet_grid(type~variable, scales="free") + geom_path()
+  facet_grid(type~., scales="free") + geom_line()
 ```
 
 ![plot of chunk oa](basic-oa.png) 

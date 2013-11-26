@@ -5,6 +5,8 @@ A cluster of particles is defined in 3 dimensions by a list with 3 components: p
 ```r
 library(cda)
 library(rgl)
+library(reshape2)
+library(plyr)
 ```
 
 
@@ -33,8 +35,7 @@ rgl.ellipsoids(cl1$r, cl1$sizes, cl1$angles, col="gold")
 ```r
 cl2 <- cluster_dimer(d=100, 
                           dihedral=45*pi/180, alpha1=10*pi/180, alpha2=0,
-                          a=35, b=12, 
-                          right=TRUE)
+                          a=35, b=12)
 
 rgl.ellipsoids(cl2$r, cl2$sizes, cl2$angles, col="gold")
 ```
@@ -56,8 +57,7 @@ rgl.ellipsoids(cl2$r, cl2$sizes, cl2$angles, col="gold")
 cl3 <- cluster_helix(N=20, R0=500, pitch=1000, 
                           delta=pi/7, delta0=0, right=TRUE,
                           a=100, b=50, c=20,
-                          angles=c("helix", "random", "fixed"),
-                          seed=123)
+                          angles="helix")
 hel3 <- helix(N = 20, R0 = 500, pitch = 1000, delta = pi/7, 
              delta0 = 0, right = TRUE)
   

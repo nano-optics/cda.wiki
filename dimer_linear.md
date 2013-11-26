@@ -5,6 +5,8 @@ The localised plasmon resonance of a dimer of nanoparticles in close proximity m
 library(cda)
 library(rgl)
 library(ggplot2)
+library(reshape2)
+library(plyr)
 ```
 
 
@@ -15,7 +17,7 @@ library(ggplot2)
 ```r
 
 # dielectric function
-wvl <- seq(400, 900)
+wvl <- seq(500, 800)
 gold <- epsAu(wvl)
 ```
 
@@ -32,17 +34,23 @@ dimer <- function(d=100, ...){
   angles <- matrix(0, ncol=3, nrow=2)
 
   cl <- list(r=r, sizes=sizes, angles=angles)
-  linear_extinction_spectrum(cl, material = gold)
+  dispersion_spectrum(cl, material = gold)
   
 }
-params <- data.frame(d=seq(100, 500, length=50))
+params <- data.frame(d=seq(50, 500, by=10))
 comparison <- mdply(params, dimer)
 
+## compare with the single-particle response
+single <- dispersion_spectrum(list(r=cbind(0,0,0), angles = cbind(0,0,0),
+                                   sizes=cbind(a=50, b=20, c=20)), material = gold)
+
 p <- 
-  ggplot(data=comparison) + 
-  facet_grid(variable~., scales="free") +
-  geom_line(aes(wavelength, value, 
+  ggplot(data=subset(comparison, polarisation == "p")) + 
+  facet_grid(type~., scales="free") +
+  geom_line(aes(wavelength, value/2, 
                 colour=d, group=d)) +
+  geom_line(aes(wavelength, value), colour="red", linetype="dashed",
+            data=subset(single, polarisation == "p")) +
   labs(y=expression(sigma[ext]*" /"*nm^2),
        x=expression(wavelength*" /"*nm), colour="distance /nm") 
 
