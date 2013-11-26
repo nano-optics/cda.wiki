@@ -77,7 +77,9 @@ demo(package = "cda")
 
 [helix_cd](helix_cd) circular dichroism for a helix of gold nanoparticles
 
-[diffractive_chain](diffractive_chain) extinction spectrum of a square array of gold nanorods
+[diffractive_chain](diffractive_chain) extinction spectrum of a linear chain of gold nanorods
+
+[diffractive_chain](diffractive_array) extinction spectrum of a square array of gold nanorods
 
 [lattice_sum](lattice_sum) lattice sum for a 2D square array of dipoles
 
