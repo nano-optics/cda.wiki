@@ -26,7 +26,5 @@ This wiki provides information to start using the package.
 
 ## Technical aspects and tests
 
-[timing_inversion](wiki/timing_inversion) is it faster to invert the interaction matrix once, or solve a linear system for multiple angles of incidence?
-
 [averaging_method](wiki/averaging_method) compares the performance of GL quadrature, QMC, and basic grid
 
