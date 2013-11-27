@@ -42,7 +42,7 @@ library(devtools)
 install_github("cda", "baptiste")
 ```
 
-On Windows, some tools will be required to compile the C++ code; for convenience here is a link to the [currrent Windows binary](cda_1.3.3.zip).
+On Windows, some tools will be required to compile the C++ code; for convenience here is a link to the [currrent Windows binary](cda_1.5.zip).
 
 
 ## Loading the package
