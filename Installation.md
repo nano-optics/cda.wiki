@@ -65,29 +65,29 @@ demo(package = "cda")
 
 ## Basic example
 
-[Simulating extinction and optical activity from a dimer of gold nanorods](basic)
+[Simulating extinction and optical activity from a dimer of gold nanorods](wiki/basic)
 
 ## Demos and tutorials
 
-[clusters](clusters) generate 3D views of some predefined cluster shapes using RGL rendering or povray
+[clusters](wiki/clusters) generate 3D views of some predefined cluster shapes using RGL rendering or povray
 
-[dimer_linear](dimer_linear) extinction spectrum of a dimer of gold nanorods
+[dimer_linear](wiki/dimer_linear) extinction spectrum of a dimer of gold nanorods
 
-[dimer_cd](dimer_cd) circular dichroism for a chiral dimer of gold nanorods
+[dimer_cd](wiki/dimer_cd) circular dichroism for a chiral dimer of gold nanorods
 
-[helix_cd](helix_cd) circular dichroism for a helix of gold nanoparticles
+[helix_cd](wiki/helix_cd) circular dichroism for a helix of gold nanoparticles
 
-[diffractive_chain](diffractive_chain) extinction spectrum of a linear chain of gold nanorods
+[diffractive_chain](wiki/diffractive_chain) extinction spectrum of a linear chain of gold nanorods
 
-[diffractive_array](diffractive_array) extinction spectrum of a square array of gold nanorods
+[diffractive_array](wiki/diffractive_array) extinction spectrum of a square array of gold nanorods
 
-[lattice_sum](lattice_sum) lattice sum for a 2D square array of dipoles
+[lattice_sum](wiki/lattice_sum) lattice sum for a 2D square array of dipoles
 
-[multiple_incidence](multiple_incidence) dispersion plot with varying angles of incidence
+[multiple_incidence](wiki/multiple_incidence) dispersion plot with varying angles of incidence
 
 ## Technical aspects and tests
 
-[averaging_method](averaging_method) compares the performance of GL quadrature, QMC, and basic grid
+[averaging_method](wiki/averaging_method) compares the performance of GL quadrature, QMC, and basic grid
 
 
 
