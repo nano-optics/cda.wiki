@@ -1,21 +1,15 @@
+## Far-field optical properties of a dimer of nanorods
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
 The localised plasmon resonance of a dimer of nanoparticles in close proximity may be described in the framework of hybridisation theory. As the separation decreases, electromagnetic coupling between the particles influences the net local field experienced by each particle, resulting in a shift of the resonance. 
 
 
 ```r
-library(cda)
-library(rgl)
-library(ggplot2)
-library(reshape2)
-library(plyr)
-```
-
-
-
-
-
-
-```r
-
 # dielectric function
 wvl <- seq(500, 800)
 gold <- epsAu(wvl)
@@ -26,7 +20,6 @@ gold <- epsAu(wvl)
 
 
 ```r
-  
 dimer <- function(d=100, ...){
   
   r <- cbind(c(0,0), c(-d/2, d/2), c(0, 0))
@@ -51,7 +44,7 @@ p <-
                 colour=d, group=d)) +
   geom_line(aes(wavelength, value), colour="red", linetype="dashed",
             data=subset(single, polarisation == "p")) +
-  labs(y=expression(sigma[ext]*" /"*nm^2),
+  labs(y=expression(sigma*" /"*nm^2),
        x=expression(wavelength*" /"*nm), colour="distance /nm") 
 
 p

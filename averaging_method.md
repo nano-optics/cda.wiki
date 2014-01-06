@@ -1,15 +1,13 @@
+## Averaging method
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
+
 Three options are provided for angular averaging: Gauss-Legendre quadrature, regular grid in (theta, phi), and a quasi-random Monte Carlo sequence on the sphere. Here we compare their performance and accuracy.
-
-
-```r
-require(cda)
-require(ggplot2)
-require(microbenchmark)
-require(xtable)
-library(reshape2)
-library(plyr)
-```
-
 
 ### Cluster definitions
 

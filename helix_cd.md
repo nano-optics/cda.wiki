@@ -1,21 +1,16 @@
+## Circular dichroism of a nanohelix
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
 A helix of more than 4 spheres is chiral, and displays optical activity. In contrast, even a small departure from sphericity allows clusters of only 2 ellipsoids to be (strongly) optically active. We compare both situations in this demo.
-
-
-```r
-library(cda)
-library(rgl)
-library(ggplot2)
-library(reshape2)
-library(plyr)
-```
-
-
-
 
 ### Cluster definition
 
 ```r
-
 # dielectric function
 wvl <- seq(400, 900)
 gold <- epsAu(wvl)
@@ -33,7 +28,7 @@ hel <- helix(N = 20, R0 = 500, pitch = 1000, delta = pi/7,
              delta0 = 0, right = TRUE)
 # visualise
 rgl.ellipsoids(cl1$r, cl1$sizes, cl1$angles, col="gold")
-  shift <- cbind(rep(1000, nrow(cl2$r)),0,0)
+lines3d(hel$smooth, lwd=1, col="red")
   shifts <- cbind(rep(1000, nrow(hel$smooth)),0,0)
 rgl.ellipsoids(cl2$r+shift, cl2$sizes, cl2$angles, col="gold")
 lines3d(hel$smooth + shifts, lwd=1, col="red")
@@ -47,7 +42,6 @@ lines3d(hel$smooth + shifts, lwd=1, col="red")
 
 
 ```r
-  
 simulation <- function(N=3, ar=1, ...){
   cl <- cluster_helix(N, R0=12, pitch=15, 
                           delta=pi/2, delta0=0, right=TRUE,

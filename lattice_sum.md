@@ -1,17 +1,12 @@
+## Lattice sum
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
 Comparison of numerical approximation to the lattice sum for a 2D array of dipoles and its converged solution.
-
-
-```r
-library(cda)
-library(rgl)
-library(ggplot2)
-library(reshape2)
-library(plyr)
-```
-
-
-
-
 
 
 ```r

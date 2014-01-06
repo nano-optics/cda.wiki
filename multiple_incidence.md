@@ -1,21 +1,16 @@
+## Multiple angles of incidence
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
 The other demos present calculations either at a fixed incidence angle along z, typically (but not necessarily) a symmetry axis of the cluster, or with full angular averaging. This demo features the intermediate situation, where a fixed cluster is studied with multiple angles of incidence. Typical applications would be dispersion plots with linear polarisation, but it is also interesting to observe the angular dependence of optical activity.
-
-
-```r
-library(cda)
-library(rgl)
-library(ggplot2)
-library(reshape2)
-library(plyr)
-```
-
-
-
 
 ### Cluster definition
 
 ```r
-
 # dielectric function
 wvl <- seq(400, 900)
 gold <- epsAu(wvl)
@@ -30,7 +25,7 @@ cl2 <- cluster_helix(5, R0=200, pitch=150,
 hel <- helix(N = 5, R0 = 200, pitch = 150, delta = pi/2, 
              delta0 = 0, right = TRUE)
 
-rgl.ellipsoids(cl2$r, cl2$sizes, cl2$angles, col="gold")
+# visualise
 lines3d(hel$smooth, lwd=1, col="red")
   shift <- cbind(rep(1000, nrow(cl$r)),0,0)
 rgl.ellipsoids(cl$r+cbind(rep(-500, 2),0,0), cl$sizes, cl$angles, col="gold")
@@ -43,7 +38,6 @@ rgl.ellipsoids(cl$r+cbind(rep(-500, 2),0,0), cl$sizes, cl$angles, col="gold")
 
 
 ```r
-
 Angles <- rep(seq(0, pi/2, length=12), 3)
 Axes <- rep(c('x','y','z'), each=12)
 
@@ -67,7 +61,6 @@ ggplot(subset(test, type == "extinction"),
 
 
 ```r
-
 variables <- expand.grid(Angles = seq(0, 2*pi, length=36),
                          Axes = c('x','y','z'))
 

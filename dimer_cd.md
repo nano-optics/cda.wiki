@@ -1,21 +1,16 @@
+## Circular dichroism of a dimer of nanorods
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
 In this example the optical activity of a chiral dimer of axi-symmetric nanoparticles is investigated. First, we visualise the parametrisation of such a dimer with the inter-particle separation, the dihedral angle, and one additional angle for each particle.
-
-
-```r
-library(cda)
-library(rgl)
-library(ggplot2)
-library(reshape2)
-library(plyr)
-```
-
-
-
 
 ### Cluster definition
 
 ```r
-
 # dielectric function
 wvl <- seq(400, 900)
 gold <- epsAu(wvl)
@@ -28,6 +23,7 @@ cl <- cluster_dimer(d=100,
 # visualise
 rgl.ellipsoids(cl$r, cl$sizes, cl$angles, col="gold")
 rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
+rgl_annotate()
 ```
 
 ![plot of chunk cluster](dimercd-cluster.png) 
@@ -39,7 +35,6 @@ The optical activity is modelled with full angular averaging over incident light
 
 
 ```r
-  
 dimer <- function(dihedral=45, ...){
   cl <- cluster_dimer(dihedral = dihedral * pi/180, ...)
   circular_dichroism_spectrum(cl, material = gold)
@@ -55,7 +50,7 @@ p <-
   facet_grid(type~variable, scales="free") +
   geom_line(aes(wavelength, value, 
                 colour=factor(dihedral))) +
-  labs(y=expression(sigma[ext]*" /"*nm^2),
+  labs(y=expression(sigma*" /"*nm^2),
        x=expression(wavelength*" /"*nm), colour="dihedral angle") +
          scale_colour_brewer(type="div", palette=3)
 

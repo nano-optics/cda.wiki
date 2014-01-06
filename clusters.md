@@ -1,22 +1,16 @@
 ## Clusters in cda
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
 A cluster of particles is defined in 3 dimensions by a list with 3 components: positions of the dipoles; Euler angles to orient the polarizability tensor in space; and sizes of the particles (3 semi-axes for ellipsoids). Functions are provided for a few types of common clusters, as well as for their visualisation in 3D using OpenGl or povray.
-
-
-```r
-library(cda)
-library(rgl)
-library(reshape2)
-library(plyr)
-```
-
-
-
-
 
 ### Manually defining a cluster
 
 ```r
-
 cl1 <- list(r = rbind(c(0, 0, 0),
                       c(0, 500, 0)),
             angles = rbind(c(0, 0, 0),
@@ -24,6 +18,7 @@ cl1 <- list(r = rbind(c(0, 0, 0),
             sizes = rbind(c(50, 20, 20),
                           c(40, 30, 30)))
 rgl.ellipsoids(cl1$r, cl1$sizes, cl1$angles, col="gold")
+rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
 ```
 
 ![plot of chunk manual](clusters-manual.png) 

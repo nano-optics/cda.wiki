@@ -1,21 +1,17 @@
+## Basic example
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
+
 In this example we define a dimer of nanorods,  model its optical response to linearly polarised light at fixed incidence, and orientation-averaged optical activity.
-
-
-```r
-library(cda)
-library(rgl)
-library(ggplot2)
-library(reshape2)
-library(plyr)
-```
-
-
-
 
 ### Manually defining a cluster
 
 ```r
-
 # dielectric function
 wvl <- seq(400, 900)
 gold <- epsAu(wvl)
@@ -31,6 +27,7 @@ cl <- list(r = rbind(c(0, 0, 0),
 # visualise
 rgl.ellipsoids(cl$r, cl$sizes, cl$angles, col="gold")
 rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
+rgl_annotate()
 ```
 
 ![plot of chunk cluster](basic-cluster.png) 
@@ -39,8 +36,6 @@ rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
 
 
 ```r
-# calculate extinction spectrum at fixed incidence
-
 linear <- dispersion_spectrum(cl, gold)
 ggplot(linear, aes(wavelength, value, linetype=type)) +
   facet_wrap(~polarisation) + geom_path()

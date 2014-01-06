@@ -1,15 +1,12 @@
+## Diffractive chain
+_baptiste Auguié -- 06 January, 2014_
+
+
+
+
+
+
 In this example we consider a periodic arrangement of ellipsoids along a line, with a separation of the order of the wavelength. The incident light is perpendicular to the chain axis. As the number of particle grows, the signature of diffractive coupling rises from the shadows of the single-particle spectrum.
-
-
-```r
-library(cda)
-library(rgl)
-library(ggplot2)
-library(reshape2)
-library(plyr)
-```
-
-
 
 
 
@@ -31,7 +28,6 @@ rgl.ellipsoids(cl$r, cl$sizes, cl$angles, col="gold")
 
 
 ```r
-
 chain <- function(N, pitch = 500, ...){
   cl <- cluster_chain(N, pitch, ...)
   dispersion_spectrum(cluster = cl, material = gold)
