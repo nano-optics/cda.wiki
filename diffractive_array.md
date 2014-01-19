@@ -1,5 +1,5 @@
 ## Diffractive array
-_baptiste Auguié -- 07 January, 2014_
+_baptiste Auguié -- 19 January, 2014_
 
 
 
@@ -39,13 +39,13 @@ array <- function(N, pitch = 500, ...){
   cl <- cluster_array(N, pitch, ...)
   dispersion_spectrum(cluster = cl, material = gold, ...)
 }
-
+  
 params <- data.frame(N=c(1, 10, 20))
 # comparison <- mdply(params, array, .progress='text')
 load("finite.rda")
 p <- 
   ggplot(data=comparison)+ facet_wrap(~type, ncol=1, scales="free")+
-  labs(y=expression(sigma[ext]*" /"*nm^2),
+labs(y=expression(sigma[ext]*" /"*nm^2),
        x=expression(wavelength*" /"*nm),
        colour = expression(N), linetype=expression(polarisation))+
   geom_line(aes(wavelength, value, linetype=polarisation,
@@ -65,7 +65,7 @@ p
 data(G0)
 pitch <- 500
 S <- array_factor(wavelength=gold$wavelength / 1.33,
-                  N=200, pitch=pitch)
+                   N=200, pitch=pitch)
 
 S$smooth <- smooth.spline(S$wavelength, Re(S$S), df=50)$y + 
   1i * smooth.spline(S$wavelength, Im(S$S), df=50)$y

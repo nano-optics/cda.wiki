@@ -1,5 +1,5 @@
 ## Far-field optical properties of a dimer of nanorods
-_baptiste Auguié -- 06 January, 2014_
+_baptiste Auguié -- 19 January, 2014_
 
 
 

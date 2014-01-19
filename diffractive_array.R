@@ -1,28 +1,8 @@
-
-## ----load,message=FALSE--------------------------------------------------
 library(cda)
 library(rgl)
 library(ggplot2)
 library(reshape2)
 library(plyr)
-library(knitr)
-
-
-## ----setup,echo=FALSE----------------------------------------------------
-knit_hooks$set(rgl = function(before, options, envir) {
-  # if a device was opened before this chunk, close it
-  if (before && rgl.cur() > 0) rgl.close()
-  hook_rgl(before, options, envir)
-})
-rgl_annotate = function(){
-  axes3d( labels = FALSE, tick = FALSE, edges=c("x", "y", "z") )
-  axis3d(labels = FALSE, tick = FALSE, 'x',pos=c(NA, 0, 0))
-  axis3d(labels = FALSE, tick = FALSE, 'y',pos=c(0, NA, 0))
-  axis3d(labels = FALSE, tick = FALSE, 'z',pos=c(0, 0, NA))
-  title3d('','','x axis','y axis','z axis')
-}
-theme_set(theme_minimal())
-
 
 ## ----cluster, rgl=TRUE,echo=-9,tidy=FALSE,fig.width=3,fig.height=3,fig.path="array-"----
 # dielectric function
@@ -50,13 +30,13 @@ array <- function(N, pitch = 500, ...){
   cl <- cluster_array(N, pitch, ...)
   dispersion_spectrum(cluster = cl, material = gold, ...)
 }
-
+  
 params <- data.frame(N=c(1, 10, 20))
 # comparison <- mdply(params, array, .progress='text')
 load("finite.rda")
 p <- 
   ggplot(data=comparison)+ facet_wrap(~type, ncol=1, scales="free")+
-  labs(y=expression(sigma[ext]*" /"*nm^2),
+labs(y=expression(sigma[ext]*" /"*nm^2),
        x=expression(wavelength*" /"*nm),
        colour = expression(N), linetype=expression(polarisation))+
   geom_line(aes(wavelength, value, linetype=polarisation,
@@ -72,7 +52,7 @@ p
 data(G0)
 pitch <- 500
 S <- array_factor(wavelength=gold$wavelength / 1.33,
-                  N=200, pitch=pitch)
+                   N=200, pitch=pitch)
 
 S$smooth <- smooth.spline(S$wavelength, Re(S$S), df=50)$y + 
   1i * smooth.spline(S$wavelength, Im(S$S), df=50)$y

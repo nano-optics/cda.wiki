@@ -1,5 +1,5 @@
 ## Circular dichroism of a nanohelix
-_baptiste Auguié -- 06 January, 2014_
+_baptiste Auguié -- 19 January, 2014_
 
 
 
