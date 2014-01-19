@@ -21,11 +21,14 @@ required <- c("Rcpp", # R/C++ interface
               "statmod", # provides Gauss-Legendre quadrature points for orientation-averaging
               "randtoolbox", # helping functions for Quasi-Monte Carlo integration
               "reshape2", # data reshaping
-              "plyr" # convenience split-and-apply functions
+              "plyr", # convenience split-and-apply functions
+              "dielectric", # permittivity of common materials
               )
-suggested <- c("dielectric", # permittivity of common materials
+suggested <- c(
                "rgl", # R interface to OpenGL for 3D visualisation
                "ggplot2", # plotting and data reshaping
+               "knitr", # literate programming (run code embedded in the wiki files)
+               "testthat", # testing code correctness
                "gridExtra" # misc. plotting facilities
                )
 dependencies <- c(required, suggested)
@@ -42,7 +45,7 @@ library(devtools)
 install_github("cda", "baptiste")
 ```
 
-On Windows, some tools will be required to compile the C++ code; for convenience here is a link to the [currrent Windows binary](cda_1.5.zip).
+On Windows, some tools will be required to compile the C++ code; for convenience here is a link to the [currrent Windows binary](cda.zip).
 
 
 ## Loading the package
