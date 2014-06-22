@@ -1,8 +1,5 @@
 ## Basic example
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -32,7 +29,6 @@ rgl_annotate()
 ```
 
 ![plot of chunk cluster](basic-cluster.png) 
-
 # calculate extinction, absorption, scattering of linearly polarised light at fixed incidence
 
 
@@ -43,7 +39,6 @@ ggplot(linear, aes(wavelength, value, linetype=type)) +
 ```
 
 ![plot of chunk linear](basic-linear.png) 
-
 
 # calculate orientation-averaged optical activity
 
@@ -56,4 +51,3 @@ ggplot(circular, aes(wavelength, value, color=variable)) +
 ```
 
 ![plot of chunk oa](basic-oa.png) 
-

@@ -1,8 +1,5 @@
 ## Averaging method
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -24,7 +21,6 @@ cl2 <- cluster_dimer(d=100,
               dihedral=0*pi/180, alpha1=20*pi/180, alpha2=0,
               a=35, b=12)
 ```
-
 
 ### Comparison
 
@@ -51,7 +47,6 @@ p
 ```
 
 ![plot of chunk comparison](averaging-comparison.png) 
-
 The dashed line is a "cheap" version of angular averaging, using only 4 orthogonal directions; it is reasonably close to the converged solution (solid line). QMC seems to perform best in terms of convergence, however, GL may appear more reliable when taking into account symmetry considerations: if a dimer is achiral, the CD signal should be zero. Because QMC uses uneven points on the sphere, it has a harder time at converging towards 0 in such cases. 
 
 
@@ -73,5 +68,4 @@ p
 ```
 
 ![plot of chunk achiral](averaging-achiral.png) 
-
 

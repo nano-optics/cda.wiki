@@ -1,8 +1,5 @@
 ## Diffractive chain
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -22,7 +19,6 @@ rgl.ellipsoids(cl$r, cl$sizes, cl$angles, col="gold")
 ```
 
 ![plot of chunk cluster](chain-cluster.png) 
-
 
 ## Influence of the chain length
 
@@ -49,4 +45,3 @@ p
 ```
 
 ![plot of chunk comparison](chain-comparison.png) 
-

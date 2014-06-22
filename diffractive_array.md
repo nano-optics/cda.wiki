@@ -1,8 +1,5 @@
 ## Diffractive array
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -30,7 +27,6 @@ rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
 
 ![plot of chunk cluster](array-cluster.png) 
 
-
 ## Influence of the array dimension
 
 
@@ -56,7 +52,6 @@ p
 ```
 
 ![plot of chunk comparison](array-comparison.png) 
-
 
 ## Comparison with semi-analytical dipole summation
 
@@ -96,4 +91,3 @@ legend("topleft", lty=c(1,1,1,1),col=c("black", 1,2,3),
 ```
 
 ![plot of chunk analytical](array-analytical.png) 
-

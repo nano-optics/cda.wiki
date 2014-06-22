@@ -1,8 +1,5 @@
 ## Far-field optical properties of a dimer of nanorods
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -14,7 +11,6 @@ The localised plasmon resonance of a dimer of nanoparticles in close proximity m
 wvl <- seq(500, 800)
 gold <- epsAu(wvl)
 ```
-
 
 ### Influence of the particle separation
 
@@ -51,4 +47,3 @@ p
 ```
 
 ![plot of chunk comparison](dimerlinear-comparison.png) 
-

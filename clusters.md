@@ -1,8 +1,5 @@
 ## Clusters in cda
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -23,7 +20,6 @@ rgl.viewpoint( theta = 0, phi = 20, fov = 70, zoom = 1)
 
 ![plot of chunk manual](clusters-manual.png) 
 
-
 ### Predefined clusters
 
 
@@ -38,14 +34,12 @@ rgl.ellipsoids(cl2$r, cl2$sizes, cl2$angles, col="gold")
 ![plot of chunk dimer](clusters-dimer.png) 
 
 
-
 ```r
 cl2 <- cluster_chain(10, pitch=100, a=50, b=30)
 rgl.ellipsoids(cl2$r, cl2$sizes, cl2$angles, col="gold")
 ```
 
 ![plot of chunk chain](clusters-chain.png) 
-
 
 
 ```r
@@ -60,6 +54,5 @@ rgl.ellipsoids(cl3$r, cl3$sizes, cl3$angles, col="gold")
 ```
 
 ![plot of chunk helix](clusters-helix.png) 
-
 
   

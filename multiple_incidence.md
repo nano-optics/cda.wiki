@@ -1,8 +1,5 @@
 ## Multiple angles of incidence
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -33,7 +30,6 @@ rgl.ellipsoids(cl$r+cbind(rep(-500, 2),0,0), cl$sizes, cl$angles, col="gold")
 
 ![plot of chunk cluster](multiple-cluster.png) 
 
-
 ### solving CD equations for two polarisations and a range of angles with rotations along x, y, z (uncoupled).
 
 
@@ -56,7 +52,6 @@ ggplot(subset(test, type == "extinction"),
 
 ![plot of chunk cd](multiple-cd.png) 
 
-
 ### Optical activity 
 
 
@@ -77,4 +72,3 @@ ggplot(subset(results, polarisation == "CD"), aes(wavelength, value)) +
 ```
 
 ![plot of chunk comparison](multiple-comparison.png) 
-

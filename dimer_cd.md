@@ -1,8 +1,5 @@
 ## Circular dichroism of a dimer of nanorods
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -27,7 +24,6 @@ rgl_annotate()
 ```
 
 ![plot of chunk cluster](dimercd-cluster.png) 
-
 
 The optical activity is modelled with full angular averaging over incident light directions. Scattering, absorption and extinction spectra are calculated for both right- and left-handed circular polarisations, and the difference corresponds to circular dichroism.
 
@@ -58,4 +54,3 @@ p
 ```
 
 ![plot of chunk comparison](dimercd-comparison.png) 
-

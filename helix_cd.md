@@ -1,8 +1,5 @@
 ## Circular dichroism of a nanohelix
-_baptiste Auguié -- 19 January, 2014_
-
-
-
+_baptiste Auguié -- 22 June, 2014_
 
 
 
@@ -37,7 +34,6 @@ lines3d(hel$smooth + shifts, lwd=1, col="red")
 ![plot of chunk cluster](helix-cluster.png) 
 
 
-
 ### Comparing spheres and ellipsoids
 
 
@@ -65,4 +61,3 @@ p
 ```
 
 ![plot of chunk comparison](helix-comparison.png) 
-
