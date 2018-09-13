@@ -1,0 +1,28 @@
+G0                      Lattice sum
+La                      La
+alpha_kuwata            alpha_kuwata
+array                   Rcpp module: array
+array_factor            array factor
+cd                      Rcpp module: cd
+cda                     Rcpp module: cda
+cda-package             cda
+circular_dichroism_spectrum
+                        circular_dichroism_spectrum
+cluster_chain           cluster_chain
+cluster_dimer           cluster_dimer
+cluster_dimer_end       cluster_dimer_end
+cluster_helix           cluster_helix
+curve_povray            curve_povray
+dispersion              Rcpp module: dispersion
+dispersion_spectrum     dispersion_spectrum
+equal_angles            equal_angles
+equal_sizes             equal_sizes
+helix                   helix
+inverse_polarizability
+                        inverse_polarizability
+particles_povray        particles_povray
+polarizability_ellipsoid
+                        polarizability_ellipsoid
+rgl.ellipsoid           rgl.ellipsoid
+rgl.ellipsoids          rgl.ellipsoids
+rgl_annotate            rgl_annotate
